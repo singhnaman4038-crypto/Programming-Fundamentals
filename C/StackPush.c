@@ -3,18 +3,18 @@
 int a[max];
 int top = -1;
 void push(int value);
-int main()
+int main(void)
 {
-    int a,data;
+    int choice, data;
     while(1)
     {
         printf("enter 1 for push\n");
         printf("enter 2 for exit\n");
 
         printf("enter your choice :  ");
-        if (scanf("%d", &a) != 1) return 1;
+        if (scanf("%d", &choice) != 1) return 1;
 
-        switch(a)
+        switch(choice)
         {
             case 1:
                  printf("enter your values to be pushed : ");
@@ -23,12 +23,11 @@ int main()
                  break;
             case 2:
                 return 0;
-                break;
             default :
                     printf("invalid option\n");
                     break;
 
-            
+
         }
     }
 }

@@ -1,7 +1,7 @@
 #include<stdio.h>
-int main()
+int main(void)
 {
-    int nz=0,z=0,i,j;
+    int i,j;
     int a[3][3];
     printf("enter matrix element :\n");
     for(i=0; i<3;i++)
@@ -19,20 +19,6 @@ int main()
         }
         printf("\n");
     }
-    for(i=0;i<3;i++)
-    {
-        for(j=0;j<3;j++)
-        {
-            if(a[i][j]!=0)
-            {
-                nz++;
-            }
-            else
-            {
-                z++;
-            }
-        }
-    }
     int k=0;
     int b[10][3];
     for(i=0;i<3;i++)
@@ -48,7 +34,7 @@ int main()
             }
         }
     }
-    for(i=0;i<nz;i++)
+    for(i=0;i<k;i++)
     {
         for(j=0;j<3;j++)
         {

@@ -2,14 +2,14 @@
 #define MAX 5
 
 void push(int value);
-void pop();
-void peek();
-void display();
+void pop(void);
+void peek(void);
+void display(void);
 
 int stack[MAX];
 int top = -1;
 
-int main() {
+int main(void) {
     int choice, value;
 
     while (1) {
@@ -29,7 +29,7 @@ int main() {
                 break;
 
             case 3:
-                peek() ;
+                peek();
                 break;
 
             case 4:
@@ -38,6 +38,10 @@ int main() {
 
             case 5:
                 return 0;
+
+            default:
+                puts("Invalid option");
+                break;
         }
     }
 }
@@ -52,7 +56,7 @@ void push(int value) {
     }
 }
 
-void pop() {
+void pop(void) {
     if (top == -1) {
         printf("Stack Underflow\n");
     } else {
@@ -61,7 +65,7 @@ void pop() {
     }
 }
 
-void peek() {
+void peek(void) {
     if (top == -1) {
         printf("Stack empty\n");
     } else {
@@ -69,7 +73,7 @@ void peek() {
     }
 }
 
-void display() {
+void display(void) {
     if (top == -1) {
         printf("Stack empty\n");
     } else {

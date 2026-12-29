@@ -1,5 +1,5 @@
 #include<stdio.h>
-int main()
+int main(void)
 {
     int i,num,position,size;
     int a[20];
@@ -31,7 +31,7 @@ int main()
     size++;
 
     printf("after insertion \n");
-    
+
     for(i=0;i<size;i++)
     {
         printf("%d ",a[i]);
